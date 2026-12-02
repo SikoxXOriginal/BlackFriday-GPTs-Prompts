@@ -1,0 +1,24 @@
+{
+  "name": "Musikazz – Fender Studio Pro",
+  "ports": {"ctrl_in": "", "ctrl_out": "", "daw_in": "", "daw_out": "", "extra_out": ""},
+  "layer_modifier": "",
+  "key_overrides": {},
+  "bindings": {
+    "1": {
+      "F1": {"label": "SAVE", "led": "flash", "press": [{"type": "hotkey", "value": "ctrl+s"}]},
+      "F2": {"label": "EDIT VIEW", "led": "flash", "press": [{"type": "hotkey", "value": "f2"}]},
+      "F3": {"label": "CONSOLE", "led": "flash", "press": [{"type": "hotkey", "value": "f3"}]},
+      "F4": {"label": "INSPECTOR", "led": "flash", "press": [{"type": "hotkey", "value": "f4"}]},
+      "F5": {"label": "BROWSER", "led": "flash", "press": [{"type": "hotkey", "value": "f5"}]},
+      "F6": {"label": "QUANTIZE", "led": "flash", "press": [{"type": "hotkey", "value": "q"}]},
+      "F7": {"label": "DUPLICATE", "led": "flash", "press": [{"type": "hotkey", "value": "d"}]},
+      "F8": {"label": "SPLIT", "led": "flash", "press": [{"type": "hotkey", "value": "alt+x"}]},
+      "USER_B": {"label": "MUSIKAZZ", "led": "flash", "press": [{"type": "url", "value": "https://musikazz.com"}]}
+    },
+    "2": {
+      "F1": {"label": "UNDO", "led": "flash", "press": [{"type": "hotkey", "value": "ctrl+z"}]},
+      "F2": {"label": "REDO", "led": "flash", "press": [{"type": "hotkey", "value": "ctrl+y"}]},
+      "KNOB_1": {"label": "ZOOM H", "cw": [{"type": "hotkey", "value": "e"}], "ccw": [{"type": "hotkey", "value": "w"}]}
+    }
+  }
+}
